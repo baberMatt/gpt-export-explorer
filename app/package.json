@@ -1,5 +1,6 @@
 {
   "name": "gpt-export-explorer",
+  "description": "Browse ChatGPT exports. Place export/ in project root; run all commands from app/ (cd app).",
   "private": true,
   "version": "0.0.0",
   "type": "module",

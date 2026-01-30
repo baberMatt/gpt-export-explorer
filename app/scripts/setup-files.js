@@ -61,7 +61,7 @@ async function run() {
   try {
     EXPORT_ROOT = await getExportRoot()
   } catch {
-    console.error('Export folder not found. Create export/ (sibling of app or inside gpt-export-explorer/) with your unzipped ChatGPT export.')
+    console.error('Export folder not found. Create export/ in the project root (sibling of app/) with your unzipped ChatGPT export.')
     process.exit(1)
   }
   console.log('Export root:', EXPORT_ROOT)

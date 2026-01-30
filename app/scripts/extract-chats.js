@@ -107,7 +107,7 @@ async function ensureDir(dir) {
 async function run() {
   const exportRoot = await getExportRoot().catch(() => null)
   if (!exportRoot && !process.argv[2]) {
-    console.error('Export folder not found. Create export/ (sibling of app or inside gpt-export-explorer/) with conversations.json inside.')
+    console.error('Export folder not found. Create export/ in the project root (sibling of app/) with conversations.json inside.')
     process.exit(1)
   }
   const defaultInput = exportRoot ? path.join(exportRoot, 'conversations.json') : process.argv[2]
